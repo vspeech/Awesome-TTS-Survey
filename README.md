@@ -26,6 +26,7 @@ Based on the type of decoder, AR TTS models can be divided into two categories: 
 |  FireRedTTS2  | FireRedTTS-2: Towards Long Conversational Speech Generation for Podcast and Chatbot | multi-codebook discrete token 12.5Hz | [Link](https://arxiv.org/abs/2509.02020) | [Link](https://github.com/FireRedTeam/FireRedTTS2) |
 |  Fish Audio S2  | Fish Audio S2 Technical Report | multi-codebook discrete token 21Hz | [Link](https://arxiv.org/abs/2603.08823) | [Link](https://github.com/fishaudio/fish-speech) |
 |  HiggsAudio   | Higgs Audio: Redefining Expressiveness in Audio Generation | multi-codebook discrete token 25Hz | [Link](https://www.boson.ai/blog/higgs-audio-v2) | [Link](https://github.com/boson-ai/higgs-audio) |
+|  Spark-TTS    | Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens | single-codebook discrete token 50Hz | [Link](https://arxiv.org/pdf/2503.01710) | [Link](https://github.com/sparkaudio/spark-tts) | 
 
 
 ## NAR TTS Models
