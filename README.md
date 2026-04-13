@@ -31,7 +31,7 @@ Based on the type of decoder, AR TTS models can be divided into two categories: 
 
 
 ## NAR TTS Models
-Based on the type of decoder, NAR TTS models can be also divided into two categories: traditional decoder (vocoder) and codec decoder.
+Based on the type of decoder, NAR TTS models can be also divided into three categories: traditional decoder (vocoder), codec decoder and VAE decoder.
 
 ### Vocoder
 | Model | Title | Paper | Github |
@@ -45,3 +45,9 @@ Based on the type of decoder, NAR TTS models can be also divided into two catego
 |-------|-------|-----|-----|-----|
 |  MaskGCT  | MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer | multi-codebook discrete token 50Hz | [Link](https://arxiv.org/abs/2409.00750) | [Link](https://github.com/open-mmlab/Amphion/tree/main/models/tts/maskgct) |
 | OmniVoice | OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models | multi-codebook discrete token 25Hz | [Link](https://arxiv.org/abs/2604.00688) | [Link](https://github.com/k2-fsa/OmniVoice) |
+
+### VAE Decoder
+| Model | Title | Tokenizer | Paper | Github | 
+|-------|-------|-----|-----|-----|  
+|  MegaTTS3  | MegaTTS 3: Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis | continuous features 25Hz | [Link](https://arxiv.org/abs/2502.18924) | [Link](https://github.com/bytedance/MegaTTS3) |
+| LongCat-AudioDiT | LongCat-AudioDiT: High-Fidelity Diffusion Text-to-Speech in the Waveform Latent Space | continuous features 11.72Hz | [Link](https://arxiv.org/abs/2603.29339) | [Link](https://github.com/meituan-longcat/LongCat-AudioDiT) |
